@@ -8,27 +8,27 @@ const { isLoading, generatePDF } = usePdfGenerator()
 <template>
   <section id="profil" aria-labelledby="hero-title" class="hero-section">
     <div class="hero-inner">
-            <h1 id="hero-title" class="hero-title">
+      <h1 id="hero-title" class="hero-title">
         Caroline Robillard —
         <span class="hero-subtitle">
-          Développeuse full-stack, produit et développement
+          Produit, agilité et technique
         </span>
       </h1>
 
       <p class="hero-text">
         7 ans à construire des applications publiques de bout en bout : cadrage avec les équipes
-        métier, développement full-stack et mise en production, avec une attention particulière à
-        l'accessibilité et à la sécurité.
+        métier, accompagnement agile, conception technique et mise en production, avec une attention
+        particulière à l'accessibilité et à la sécurité.
       </p>
 
       <p class="hero-text">
-        J'aime surtout les débuts de projet : poser un socle technique solide sur lequel une équipe
-        peut ensuite s'appuyer pour faire grandir le produit.
+        J'aime surtout les débuts de projet : poser un socle solide sur lequel une équipe peut
+        ensuite s'appuyer pour faire grandir le produit.
       </p>
 
       <p class="hero-text">
         Je suis spécialisée dans la conception de socles applicatifs et la structuration de produits
-        numériques dès leurs phases initiales, dans des environnements publics complexes.
+        numériques dès leurs phases initiales.
       </p>
 
       <ul class="contact-list" aria-label="Informations de contact">
