@@ -57,24 +57,6 @@ export const skillCategories: SkillCategory[] = [
 
 export const projects: Project[] = [
   {
-    id: "yeppoa",
-    title: "Yeppoa",
-    description:
-      "Conception, développement assistée par IA et mise en production en solo d'un service de partage de photos d'événements : les invités scannent un QR code et envoient leurs photos, sans compte ni application.",
-    details:
-      "Défis photo, palmarès voté par les invités et projection en direct sur grand écran. Paiement Stripe, stockage S3, RGPD, accessibilité et sécurité (double authentification, CSP), 200 tests automatisés, déploiement Docker sur VPS. Développé avec assistance IA. En ligne sur yeppoa.fr.",
-    tags: ["Produit en solo", "Nuxt & Prisma", "En production"],
-  },
-  {
-    id: "indikeo",
-    title: "Indikeo",
-    description:
-      "Conception, développement assisté par IA et mise en ligne en solo d'une plateforme d'apport d'affaires pour les agences immobilières : les apporteurs recommandent un contact depuis leur téléphone ou leur ordinateur, l'agence suit chaque dossier et ne paie la commission qu'une fois ses honoraires encaissés.",
-    details:
-      "Plateforme multi-agences : chaque agence a son espace, ses couleurs et ses règles, invite ses apporteurs par QR code, valide leurs comptes, suit les dossiers, échange par messagerie et calcule la commission. Types de recommandation, étapes et vocabulaire configurables pour d'autres métiers (courtage, crédit). Authentification Keycloak avec double authentification, isolation des données par agence (sécurité par lignes PostgreSQL), IBAN chiffrés, abonnement Stripe, RGPD, écoconception, plus de 400 tests automatisés, déploiement Docker sur VPS. Développé avec assistance IA. En bêta, en ligne sur indikeo.fr.",
-    tags: ["Produit en solo", "NestJS, Vue & Prisma", "En bêta"],
-  },
-  {
     id: "candilib",
     title: "Candilib",
     description:
@@ -108,6 +90,15 @@ export const projects: Project[] = [
       "Développement front-end et automatisation de collecte de données (scraping Python) pour un outil orienté terrain.",
     tags: ["Front-end", "Data scraping"],
   },
+    {
+    id: "biblionum",
+    title: "Biblionum",
+    description:
+      "Scrum Master puis Product Owner sur une application de suivi des démarches associatives via Démarches Simplifiées.",
+    details:
+      "Coordination produit et priorisation fonctionnelle entre besoins métiers et équipe de développement.",
+    tags: ["PO", "Scrum", "Produit"],
+  },
   {
     id: "mentorat",
     title: "Mentorat",
@@ -117,39 +108,58 @@ export const projects: Project[] = [
       "Recommandation finale d'adoption d'une solution sur étagère (make vs buy).",
     tags: ["Product discovery", "UX", "Benchmark"],
   },
-  {
-    id: "biblionum",
-    title: "Biblionum",
+
+    {
+    id: "mymirai",
+    title: "MyMirai",
     description:
-      "Scrum Master puis Product Owner sur une application de suivi des démarches associatives via Démarches Simplifiées.",
+      "Maquette fonctionnelle d'un assistant numérique personnel pour les agents du Ministère de l'Intérieur : un point d'entrée unique qui centralise les applications métier, les tâches du quotidien et la recherche documentaire, avec une couche d'intelligence artificielle.",
     details:
-      "Coordination produit et priorisation fonctionnelle entre besoins métiers et équipe de développement.",
-    tags: ["PO", "Scrum", "Produit"],
+      "Accueil personnalisé, tâches en attente classées et priorisées, lancement d'actions récurrentes, recherche documentaire assistée par IA, assistant contextuel dans le panneau latéral et gestion du temps. Authentification Keycloak (OIDC), application installable et utilisable hors ligne (PWA), tests unitaires et de bout en bout, déploiement Docker et chart Helm. Vue 3, Pinia et DSFR.",
+    tags: ["Maquette fonctionnelle", "Vue & DSFR", "IA générative"],
+  },
+   {
+    id: "ada",
+    title: "Ada",
+    description:
+      "Initiative personnelle : conception et développement d'ADA (Atelier de Développement Assisté), une interface no-code qui permet à des personnes qui ne codent pas, notamment des PO, de réaliser leurs POC en autonomie avec un assistant de code IA.",
+    details:
+      "La personne crée un projet, décrit ses besoins en user stories ou signale un problème ; l'assistant pose ses questions, fait valider un plan, code avec tests et contrôle d'accessibilité (axe-core, RGAA), puis livre une pull request fusionnée quand la CI est verte. Stories suivies dans GitHub, aperçu du produit en direct, estimation de l'empreinte carbone, skills au format ouvert Agent Skills compatibles avec plusieurs assistants. Interface Vue, NestJS et DSFR.",
+    tags: ["Initiative personnelle", "Vue & NestJS", "IA générative"],
   },
 ]
 
 export const experiences: Experience[] = [
   {
-    id: "studio-14",
-    organization: "Le Studio 14",
-    role: "Fondatrice — studio de développement indépendant",
-    startDate: "2026",
+    id: "dnum-retour",
+    organization: "Ministère de l'Intérieur / DNUM",
+    role: "Ingénierie logicielle & produit",
+    startDate: "2023",
     endDate: null,
-    startDatetime: "2026-11",
+    startDatetime: "2023-06",
     endDatetime: null,
     description:
-      "Studio où je conçois et développe mes propres produits, en parallèle de mon poste : de l'idée à la mise en ligne, en passant par le développement, le paiement, la conformité et la communication.",
-    details:
-      "Yeppoa (galerie photo d'événements, en ligne), Indikeo (apport d'affaires immobilier, en bêta), Ludoudoux (jeux pour les 3-6 ans, en développement), Galerie Modèle (galerie d'art en 3D, en réflexion). En ligne sur lestudio14.dev.",
+      "Retour à la Direction Numérique du Ministère de l'Intérieur : développement de produits numériques publics.",
+  },
+  {
+    id: "mainbot",
+    organization: "Mainbot",
+    role: "Software Application Developer",
+    startDate: "2023",
+    endDate: "2023",
+    startDatetime: "2023-01-23",
+    endDatetime: "2023-05-31",
+    description:
+      "Développement applicatif sur le Winkiverse, plateforme à visée éducative construite autour de salles 3D. Amélioration et mise à jour de la landing page, et participation aux réunions de cadrage des jeux du Winkiverse.",
   },
   {
     id: "dnum",
     organization: "Ministère de l'Intérieur / DNUM",
     role: "Ingénierie logicielle & produit",
     startDate: "2018",
-    endDate: null,
+    endDate: "2023",
     startDatetime: "2019-04",
-    endDatetime: null,
+    endDatetime: "2023-01",
     description:
       "Développement de produits numériques publics au sein de la Direction Numérique du Ministère de l'Intérieur.",
   },
