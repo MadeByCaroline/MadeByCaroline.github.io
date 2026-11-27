@@ -93,7 +93,7 @@ export function usePdfGenerator() {
       doc.setFont('helvetica', 'normal')
       doc.setFontSize(12)
       doc.setTextColor(80, 80, 80)
-      doc.text('Développeuse Full-Stack Senior — Conception de socles applicatifs', margin, y)
+      doc.text('Caroline Robillard — Produit, agilité et technique', margin, y)
       y += 6
 
       doc.setFontSize(9)
@@ -106,10 +106,10 @@ export function usePdfGenerator() {
       y += 8
 
       // ─── Profil ─────────────────────────────────────────────────────────────
-
+  
       y = addSectionTitle('Profil', y)
       y = addWrappedText(
-        'Développeuse Full-Stack spécialisée dans la conception et la construction de produits numériques complexes au sein de systèmes publics critiques. Expérience en architecture front-end, structuration de socles applicatifs et développement de produits à forte contrainte (accessibilité, sécurité, volumétrie).',
+        "7 ans à construire des applications publiques de bout en bout : cadrage avec les équipes métier, accompagnement agile, conception technique et mise en production, avec une attention particulière à l'accessibilité et à la sécurité.",
         margin,
         y,
         contentWidth,
