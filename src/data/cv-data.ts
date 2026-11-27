@@ -37,9 +37,9 @@ export const skillCategories: SkillCategory[] = [
       { label: "Backend : NestJS, Prisma, PostgreSQL" },
       { label: "Tests : Jest, Cypress, Vitest, TDD" },
       { label: "RGAA, accessibilité, performance" },
-      { label: "Mise en production : Docker, VPS, Stripe, stockage S3, supervision" },
+      { label: "Mise en production : Docker, VPS, stockage S3, supervision" },
       { label: "Sécurité applicative et RGPD : double authentification, CSP, conservation des données" },
-      { label: "Utilisation avancée des LLM pour accélérer les cycles de développement : génération de tests, assistance au refactoring et documentation technique."},
+      { label: "Utilisation avancée des LLM pour accélérer les cycles de développement : génération de tests, assistance au refactoring et documentation technique." },
     ],
   },
   {
@@ -49,7 +49,7 @@ export const skillCategories: SkillCategory[] = [
       { label: "Contribution PO / Scrum dans des équipes produit" },
       { label: "Animation de rituels et coordination transverse" },
       { label: "Analyse utilisateur et cadrage fonctionnel" },
-      { label: "Approche produit orientée valeur et compréhension métier dans des environnements publics complexes."},
+      { label: "Approche produit orientée valeur et compréhension métier dans des environnements publics complexes." },
     ],
   },
 ]
@@ -59,7 +59,7 @@ export const projects: Project[] = [
     id: "candilib",
     title: "Candilib",
     description:
-      "Participation à la création du MVP national au sein du Lab MI (future DNUM), dans une équipe de 4 à 5 personnes. Développement fullstack d'une plateforme publique ayant contribué à la réduction des délais d'attente de 9 à 3 mois.",
+      "Participation à la création du MVP national au sein du Lab MI (future DNUM), dans une équipe de 4 à 5 personnes. Conception et réalisation d'une plateforme publique ayant contribué à la réduction des délais d'attente de 9 à 3 mois.",
     details:
       "Fonctionnalités critiques : authentification, gestion des droits, recherche candidats, templates e-mails.",
     tags: ["Vue.js", "Node.js", "MVP public"],
@@ -89,7 +89,7 @@ export const projects: Project[] = [
       "Développement front-end et automatisation de collecte de données (scraping Python) pour un outil orienté terrain.",
     tags: ["Front-end", "Data scraping"],
   },
-    {
+  {
     id: "biblionum",
     title: "Biblionum",
     description:
@@ -107,8 +107,7 @@ export const projects: Project[] = [
       "Recommandation finale d'adoption d'une solution sur étagère (make vs buy).",
     tags: ["Product discovery", "UX", "Benchmark"],
   },
-
-    {
+  {
     id: "mymirai",
     title: "MyMirai",
     description:
@@ -117,9 +116,9 @@ export const projects: Project[] = [
       "Accueil personnalisé, tâches en attente classées et priorisées, lancement d'actions récurrentes, recherche documentaire assistée par IA, assistant contextuel dans le panneau latéral et gestion du temps. Authentification Keycloak (OIDC), application installable et utilisable hors ligne (PWA), tests unitaires et de bout en bout, déploiement Docker et chart Helm. Vue 3, Pinia et DSFR.",
     tags: ["Maquette fonctionnelle", "Vue & DSFR", "IA générative"],
   },
-   {
+  {
     id: "ada",
-    title: "Ada",
+    title: "ADA",
     description:
       "Initiative personnelle : conception et développement d'ADA (Atelier de Développement Assisté), une interface no-code qui permet à des personnes qui ne codent pas, notamment des PO, de réaliser leurs POC en autonomie avec un assistant de code IA.",
     details:
@@ -132,7 +131,7 @@ export const experiences: Experience[] = [
   {
     id: "dnum-retour",
     organization: "Ministère de l'Intérieur / DNUM",
-    role: "Ingénierie logicielle & produit",
+    role: "Produit & développement",
     startDate: "2023",
     endDate: null,
     startDatetime: "2023-06",
@@ -154,7 +153,7 @@ export const experiences: Experience[] = [
   {
     id: "dnum",
     organization: "Ministère de l'Intérieur / DNUM",
-    role: "Ingénierie logicielle & produit",
+    role: "Produit & développement",
     startDate: "2019",
     endDate: "2023",
     startDatetime: "2019-04",
@@ -203,8 +202,4 @@ export const contactInfo = {
   location: "Nesle (80) \u2014 Télétravail hybride",
   email: "carolinerobillard@outlook.fr",
   experience: "7 ans d'expérience",
-  cvFile: {
-    label: "Télécharger mon CV (PDF, 150\u00a0Ko)",
-    href: "/cv-caroline-robillard.pdf",
-  },
 }
