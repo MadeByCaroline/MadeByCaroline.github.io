@@ -49,7 +49,6 @@ export const skillCategories: SkillCategory[] = [
       { label: "Contribution PO / Scrum dans des équipes produit" },
       { label: "Animation de rituels et coordination transverse" },
       { label: "Analyse utilisateur et cadrage fonctionnel" },
-      { label: "Création et lancement d'un produit en solo : offres et tarification, conformité légale, communication" },
       { label: "Approche produit orientée valeur et compréhension métier dans des environnements publics complexes."},
     ],
   },
