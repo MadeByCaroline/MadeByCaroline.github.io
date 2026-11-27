@@ -156,7 +156,7 @@ export const experiences: Experience[] = [
     id: "dnum",
     organization: "Ministère de l'Intérieur / DNUM",
     role: "Ingénierie logicielle & produit",
-    startDate: "2018",
+    startDate: "2019",
     endDate: "2023",
     startDatetime: "2019-04",
     endDatetime: "2023-01",
