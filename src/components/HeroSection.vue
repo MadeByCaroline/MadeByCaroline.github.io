@@ -8,24 +8,22 @@ const { isLoading, generatePDF } = usePdfGenerator()
 <template>
   <section id="profil" aria-labelledby="hero-title" class="hero-section">
     <div class="hero-inner">
-      <h1 id="hero-title" class="hero-title">
+            <h1 id="hero-title" class="hero-title">
         Caroline Robillard —
         <span class="hero-subtitle">
-          Développeuse Full-Stack Senior, Conception de socles applicatifs
+          Développeuse full-stack, produit et développement
         </span>
       </h1>
 
       <p class="hero-text">
-        Développeuse Full-Stack spécialisée dans la conception et la construction de produits
-        numériques complexes au sein de systèmes publics critiques. Expérience en architecture
-        front-end, structuration de socles applicatifs et développement de produits à forte
-        contrainte (accessibilité, sécurité, volumétrie).
+        7 ans à construire des applications publiques de bout en bout : cadrage avec les équipes
+        métier, développement full-stack et mise en production, avec une attention particulière à
+        l'accessibilité et à la sécurité.
       </p>
 
       <p class="hero-text">
-        J'interviens principalement sur la phase de fondation des produits : création de socles
-        techniques, structuration d'architecture et mise en place de bases solides permettant la
-        montée en équipe et l'évolution produit.
+        J'aime surtout les débuts de projet : poser un socle technique solide sur lequel une équipe
+        peut ensuite s'appuyer pour faire grandir le produit.
       </p>
 
       <p class="hero-text">
