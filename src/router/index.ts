@@ -7,7 +7,7 @@ const routes: RouteRecordRaw[] = [
     path: '/',
     name: 'home',
     component: HomeView,
-    meta: { title: 'Caroline Robillard — Développeuse Full-Stack Senior' },
+    meta: { title: 'Caroline Robillard — Produit, agilité et technique' },
   },
 ]
 
@@ -24,7 +24,7 @@ const router = createRouter({
 
 router.afterEach((to) => {
   const title = to.meta.title as string | undefined
-  document.title = title ?? 'Caroline Robillard — Développeuse Full-Stack Senior'
+  document.title = title ?? 'Caroline Robillard — Produit, agilité et technique'
 
   // Remettre le focus sur le contenu principal à chaque changement de page (RGAA)
   requestAnimationFrame(() => {
